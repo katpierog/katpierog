@@ -1,4 +1,4 @@
-# Hi, I'm Katarzyna,
+# Hi, I'm Katarzyna
 
 Frontend Developer with several years of experience building interactive
 applications in React and Preact. I care about accessibility, performance and
